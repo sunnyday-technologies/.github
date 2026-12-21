@@ -2,6 +2,8 @@
 
 Sunnyday Technologies is a materials and manufacturing technology company in Wisconsin, USA. We develop open hardware, engineering data standards, CAD validation tools, and decision-support software for additive manufacturing.
 
+[![M3-CRETE prints Sunnyday Technologies’ public project activity. Taller, brighter tiles show days with more commits.](https://raw.githubusercontent.com/sunnyday-technologies/.github/printer-art/m3-crete.svg)](https://github.com/sunnyday-technologies/M3-CRETE)
+
 ## Public GitHub projects
 
 | Project | Repository | Public surface | Role |
